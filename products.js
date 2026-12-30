@@ -714,4 +714,15 @@ window.AA_PRODUCTS = [
     images: ["assets/img/laundry-basket-lid-1.jpg", "assets/img/laundry-basket-lid-2.jpg", "assets/img/laundry-basket-lid-3.jpg", "assets/img/laundry-basket-lid-4.jpg"],
     desc: "A tall laundry basket with a lid that keeps the washing out of sight. It is stiffened non-woven fabric with a handle on each side, holds about 75 litres, and folds flat when it is empty. The lid lifts off and sits flat on top, and the inside wipes clean."
   },
+
+  {
+    id: "bedsheet-king-3pc", cat: "home", added: "2026-12-30", saleCut: 3,
+    name: "King Bedsheet with 2 Pillow Covers",
+    line: "Purple print, flat sheet, 3 pieces",
+    price: 349,
+    cod: true,
+    tag: "Home",
+    images: ["assets/img/bedsheet-king-3pc-1.jpg", "assets/img/bedsheet-king-3pc-2.jpg", "assets/img/bedsheet-king-3pc-3.jpg", "assets/img/bedsheet-king-3pc-4.jpg"],
+    desc: "A king size flat bedsheet in a printed purple pattern, with two matching pillow covers, so the whole bed is done in one go. The cotton is light, the print runs edge to edge and there is a border along both sides. Three pieces in the pack: one sheet and two pillow covers."
+  },
 ];
