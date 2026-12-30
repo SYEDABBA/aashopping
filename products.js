@@ -298,7 +298,7 @@ window.AA_PRODUCTS = [
     price: 249,
     cod: true,
     tag: "Home",
-    images: ["assets/img/tissuebox-1.jpg", "assets/img/tissuebox-2.jpg"],
+    images: ["assets/img/tissuebox-1.jpg"],
     desc: "A tissue box cover in black faux leather with stitched edges and a slot on top. Holds a standard tissue box and lifts off for refilling. For a car, a desk or a bedside table."
   },
   {
