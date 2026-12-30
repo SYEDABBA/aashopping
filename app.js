@@ -9,6 +9,10 @@
 
   /* ---------- helpers ---------- */
   function money(n) { return '\u20B9' + Number(n).toLocaleString('en-IN'); }
+  function setMeta(txt) {
+    var m = document.querySelector('meta[name="description"]');
+    if (m) m.setAttribute('content', txt);
+  }
   function esc(s) {
     return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) {
       return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
@@ -104,6 +108,8 @@
   /* ---------- home ---------- */
   function viewHome(cat) {
     cat = cat || 'all';
+    document.title = 'AA Shopping - home, clothes, accessories and more';
+    setMeta('Kitchen and home, clothes and accessories, phone and car, beauty and kids. Fair prices, cash on delivery on most pin codes, delivered across India.');
     var list = PRODUCTS.filter(function (p) { return cat === 'all' || p.cat === cat; });
     var spot = PRODUCTS.filter(function (p) { return p.id === SPOT; })[0];
 
@@ -185,12 +191,15 @@
         '<div><span>Payment</span><span>Cash on delivery, paid to the courier</span></div>' +
       '</div>' +
       '<p class="ret">If the product arrives damaged or wrong, email us within 48 hours with a photo and we will arrange a replacement or a refund.</p>' +
+      '<p class="soldby">Sold by AA Shopping, Mysuru, Karnataka. <a href="about.html">About us</a> \u00b7 <a href="shipping.html">Delivery</a> \u00b7 <a href="returns.html">Returns &amp; refunds</a> \u00b7 <a href="contact.html">Contact</a></p>' +
       '<div class="buybar">' +
         '<div class="bp">' + money(pr.now) + '</div>' +
         '<a class="btn" href="#/order/' + esc(p.id) + '">Order now</a>' +
       '</div>' +
     '</div>';
 
+    document.title = p.name + ' - ' + money(pr.now) + ' | AA Shopping';
+    setMeta(p.name + '. ' + (p.line || '') + ' ' + money(pr.now) + ', cash on delivery, delivered in 7 to 12 days across India.');
     var track = document.getElementById('track');
     var dotEls = document.querySelectorAll('.dot');
     if (track && dotEls.length) {
@@ -249,6 +258,8 @@
     var p = byId(id);
     if (!p) { viewHome(); return; }
     if (!p.sizes || !p.sizes.length) pickedSize = null;
+    document.title = 'Place order - ' + p.name + ' | AA Shopping';
+    setMeta('Place your order for ' + p.name + '. Cash on delivery, nothing to pay now. We email the delivery date.');
     var codHtml = p.cod ? (
       '<label class="payopt on" id="opt-cod">' +
         '<input type="radio" name="pay" value="cod" checked>' +
@@ -488,3 +499,4 @@
 
   route();
 })();
+
