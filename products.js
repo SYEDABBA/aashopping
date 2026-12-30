@@ -681,4 +681,25 @@ window.AA_PRODUCTS = [
     images: ["assets/img/jewellery-box-2layer-1.jpg", "assets/img/jewellery-box-2layer-2.jpg"],
     desc: "A two-layer jewellery box with ring rolls in the top tray, small compartments for earrings and a deeper well under the tray for chains and bangles. The lid has a mirror inside and the outside is leather-look."
   },
+
+  {
+    id: "toiletry-bag-hanging", cat: "beauty", added: "2026-12-30", saleCut: 3,
+    name: "Hanging Toiletry Bag",
+    line: "Unzips into a hanging shelf",
+    price: 239,
+    cod: true,
+    tag: "Beauty",
+    images: ["assets/img/toiletry-bag-hanging-1.jpg", "assets/img/toiletry-bag-hanging-2.jpg", "assets/img/toiletry-bag-hanging-3.jpg", "assets/img/toiletry-bag-hanging-4.jpg"],
+    desc: "A travel wash bag that opens out and hangs from a hook, so bottles stand upright instead of being dug out of a bundle. The front section unzips flat, mesh pockets hold brushes, tubes and a razor, and it zips shut into a flat case with a carry handle. Nylon, wipes clean."
+  },
+  {
+    id: "wardrobe-box-2", cat: "home", added: "2026-12-30", saleCut: 5,
+    name: "Wardrobe Storage Boxes, Set of 2",
+    line: "Fold flat when empty, stack two high",
+    price: 369,
+    cod: true,
+    tag: "Home",
+    images: ["assets/img/wardrobe-box-2-1.jpg", "assets/img/wardrobe-box-2-2.jpg"],
+    desc: "Two canvas boxes with lids that fold flat when empty, so they sit on a wardrobe top or under a bed and take no room when not in use. Each is about 15 inches long and 9.5 inches high, with a label slot at the front and a lid that lifts off."
+  },
 ];
