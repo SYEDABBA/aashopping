@@ -36,23 +36,6 @@
     var ymd = String(d.getFullYear()).slice(2) + pad(d.getMonth() + 1) + pad(d.getDate());
     return 'AA-' + ymd + '-' + Math.floor(1000 + Math.random() * 9000);
   }
-  function srcTag() {
-    try {
-      var m = location.search.match(/[?&](?:src|utm_source)=([^&]+)/);
-      if (m) { var v = decodeURIComponent(m[1]).replace(/[^a-zA-Z0-9_-]/g, '').slice(0, 24); if (v) return v; }
-    } catch (e) {}
-    try { return (localStorage.getItem('aa_src') || '').slice(0, 24); } catch (e) { return ''; }
-  }
-  try {
-    var s0 = srcTag();
-    if (s0) localStorage.setItem('aa_src', s0);
-  } catch (e) {}
-  function waLink(text) {
-    return 'https://wa.me/' + (C.whatsapp || '') + '?text=' + encodeURIComponent(text);
-  }
-  function waAsk(p) {
-    return waLink('Hi, about ' + p.name + ' (' + money(p.price) + ') on AA Shopping: https://syedabba.github.io/aashopping/p/' + p.id + '/');
-  }
   function copyText(text, btn) {
     var done = function () {
       var old = btn.textContent; btn.textContent = 'Copied';
@@ -147,20 +130,6 @@
 
     var catTitle = cat === 'all' ? 'All products' : (CATS.filter(function (c) { return c.id === cat; })[0] || {}).label;
 
-    var howTo = '<section class="howto">' +
-        '<div class="sechead"><h2>How ordering works</h2><span>Three steps, no account</span></div>' +
-        '<div class="steps3">' +
-          '<div class="step3"><b>1. Pick</b><span>Choose the item and the size. Prices are final, in rupees.</span></div>' +
-          '<div class="step3"><b>2. Tell us where</b><span>Name, phone, address. That is all we ask for.</span></div>' +
-          '<div class="step3"><b>3. Pay on delivery</b><span>Cash to the courier when the parcel reaches you. Nothing in advance.</span></div>' +
-        '</div>' +
-      '</section>';
-
-    var contactBox = '<section class="contact">' +
-        '<div><strong>Questions before you order?</strong><span>Message us on WhatsApp and a person replies.</span></div>' +
-        '<a class="wa small" href="' + esc(waLink('Hi, I have a question about a product on AA Shopping')) + '" target="_blank" rel="noopener">WhatsApp us</a>' +
-      '</section>';
-
     app.innerHTML = '<section class="hero">' +
         '<div class="wrap">' +
           '<img class="logo" src="assets/logo-full.jpg" alt="AA Shopping" width="330" height="220">' +
@@ -170,12 +139,10 @@
         '</div>' +
       '</section>' +
       '<div class="wrap">' +
-        howTo +
         spotSection +
         '<nav class="chips">' + chips + '</nav>' +
         '<div class="sechead"><h2>' + esc(catTitle) + '</h2><span>' + list.length + ' items</span></div>' +
         '<div class="grid">' + list.map(cardHtml).join('') + '</div>' +
-        contactBox +
         '<div class="trust">' +
           '<div><strong>Free delivery on most pin codes</strong><span>Confirmed before you pay.</span></div>' +
           '<div><strong>Usually delivered in 7 to 12 days</strong><span>We email you the exact date.</span></div>' +
@@ -209,8 +176,8 @@
       (p.sizes && p.sizes.length ? '<div class="sizes" id="sizes"><div class="szlab">Size <span class="req">*</span></div><div class="szrow">' +
         p.sizes.map(function (sz) {
           return '<button type="button" class="szchip" data-size="' + esc(sz) + '">' + esc(sz) + '</button>';
-        }).join('') + '</div><p class="szhint" id="szhint">Choose a size to order. Not sure? Ask us on WhatsApp and we will confirm before it ships.</p></div>' : '') +
-      '<p class="dline"><b>Cash on delivery</b> \u00b7 pay the courier when it arrives \u00b7 usually delivered in 7 to 12 days, exact date confirmed by message after you order.</p>' +
+        }).join('') + '</div><p class="szhint" id="szhint">Choose a size to order.</p></div>' : '') +
+      '<p class="dline">Usually delivered in 7 to 12 days. We confirm the exact date by email after you order.</p>' +
       '<p class="desc">' + esc(p.desc || '') + '</p>' +
       '<div class="facts">' +
         '<div><span>Delivery</span><span>' + deliveryWindow() + '</span></div>' +
@@ -222,7 +189,6 @@
         '<div class="bp">' + money(pr.now) + '</div>' +
         '<a class="btn" href="#/order/' + esc(p.id) + '">Order now</a>' +
       '</div>' +
-      '<a class="wa" href="' + esc(waAsk(p)) + '" target="_blank" rel="noopener">Ask on WhatsApp</a>' +
     '</div>';
 
     var track = document.getElementById('track');
@@ -304,13 +270,13 @@
             return '<label class="szchip' + (pickedSize === sz ? ' on' : '') + '"><input type="radio" name="sz" value="' + esc(sz) + '"' +
               (pickedSize === sz ? ' checked' : '') + '><span>' + esc(sz) + '</span></label>';
           }).join('') + '</div></div>' +
-          '<p class="note" id="sznote">This is the size we order from our supplier. If you are between two sizes, message us on WhatsApp before ordering and we will confirm.</p></fieldset>' : '') +
+          '<p class="note" id="sznote">This is the size we order from the supplier. Check it against the size you usually wear; the listing does not publish a size chart.</p></fieldset>' : '') +
         '<fieldset><label for="nm">Full name <span class="req">*</span></label>' +
           '<input id="nm" name="nm" type="text" autocomplete="name" placeholder="Name of the person receiving the parcel"></fieldset>' +
         '<fieldset><label for="ph">Phone number <span class="req">*</span></label>' +
           '<input id="ph" name="ph" type="tel" inputmode="numeric" autocomplete="tel" maxlength="10" placeholder="10 digit mobile number"></fieldset>' +
-        '<fieldset><label for="em">Email <span class="opt">(optional)</span></label>' +
-          '<input id="em" name="em" type="email" inputmode="email" autocomplete="email" placeholder="Only if you want a written confirmation"></fieldset>' +
+        '<fieldset><label for="em">Email <span class="req">*</span></label>' +
+          '<input id="em" name="em" type="email" inputmode="email" autocomplete="email" placeholder="We email your order confirmation and delivery date here"></fieldset>' +
         '<fieldset><label for="ad1">House / building / street <span class="req">*</span></label>' +
           '<input id="ad1" name="ad1" type="text" autocomplete="address-line1" placeholder="House no, building, street"></fieldset>' +
         '<fieldset><label for="ad2">Area, colony, landmark</label>' +
@@ -381,7 +347,7 @@
 
     if (name.length < 2) return fail('Please enter the name of the person receiving the parcel.', 'nm');
     if (!/^[6-9]\d{9}$/.test(phone)) return fail('Please enter a valid 10 digit mobile number.', 'ph');
-    if (email && !/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) return fail('That email looks incomplete. Leave it empty if you do not want email updates.', 'em');
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) return fail('Please enter your email, we send the delivery date there.', 'em');
     if (ad1.length < 4) return fail('Please enter the house, building or street.', 'ad1');
     if (city.length < 2) return fail('Please enter the city or town.', 'ct');
     if (state.length < 2) return fail('Please enter the state.', 'st');
@@ -420,7 +386,6 @@
     payload['Address'] = o.addr.join(', ');
     payload['Note'] = o.note || '-';
     payload['Expected delivery'] = o.eta;
-    payload['Came from'] = srcTag() || 'direct';
     payload['Full order block'] = o.text;
 
     fetch(C.formEndpoint, {
@@ -471,7 +436,7 @@
 
     var head = ok
       ? '<div class="tick">&#10003;</div><h1>Order sent</h1>' +
-        '<p class="sub">We have your order. ' + (o.email ? 'We will email the delivery date to <b>' + esc(o.email) + '</b>.' : 'We will message the delivery date to your phone <b>' + esc(o.phone) + '</b>.') + '</p>'
+        '<p class="sub">We have your order. We will email the delivery date to <b>' + esc(o.email) + '</b>.</p>'
       : '<div class="tick warn">!</div><h1>Could not send automatically</h1>' +
         '<p class="sub">Your order is ready below but our form did not go through. Send it in one tap with the button underneath and we will pick it up.</p>';
 
@@ -484,12 +449,11 @@
       '<div class="refbox"><div class="lab">Your order number</div><div class="ref">' + esc(o.ref) + '</div>' +
         (o.size ? '<div class="szline">Size ' + esc(o.size) + ' · ' + esc(o.product.name) + '</div>' : '') + '</div>' +
       '<ol class="steps">' +
-        (ok ? '<li>Save your order number. ' + (o.email ? 'We email the delivery date to <b>' + esc(o.email) + '</b>.' : 'We message the delivery date to <b>' + esc(o.phone) + '</b>.') + '</li>'
+        (ok ? '<li>Save your order number. We email the delivery date to <b>' + esc(o.email) + '</b> and answer any question you send from that address.</li>'
             : '<li>Tap the email button below and send the order that is already written out for you.</li>') +
         payBlock +
         '<li>We confirm the delivery date. Expected delivery: <b>' + esc(o.eta) + '</b>.</li>' +
       '</ol>' +
-      '<a class="wa" href="' + esc(waLink('Hi, my order number is ' + o.ref + ' for ' + o.product.name)) + '" target="_blank" rel="noopener">Message us on WhatsApp about this order</a>' +
       '<div class="btnrow">' +
         (ok ? '' : '<a class="btn" href="' + esc(mailtoLink(o)) + '">Send order by email</a>') +
         '<button class="btn ghost" type="button" id="copyall">Copy order details</button>' +
@@ -503,24 +467,6 @@
     window.scrollTo(0, 0);
   }
 
-  /* ---------- help ---------- */
-  function viewHelp() {
-    app.innerHTML = '<div class="wrap help">' +
-      '<a class="back" href="#/">&larr; All products</a>' +
-      '<h1>Delivery, payment and returns</h1>' +
-      '<div class="facts">' +
-        '<div><span>Payment</span><span>Cash on delivery. You pay the courier when the parcel reaches you. Nothing is taken in advance and we never ask for a UPI transfer or a card.</span></div>' +
-        '<div><span>Delivery time</span><span>Usually 7 to 12 days across India. We message you the exact date once the order is placed.</span></div>' +
-        '<div><span>Delivery charge</span><span>Free on most PIN codes. If your address carries a charge we tell you before you pay anything.</span></div>' +
-        '<div><span>Returns</span><span>If the item arrives damaged or is not what you ordered, message us within 48 hours with a photo. We arrange a replacement or a refund.</span></div>' +
-        '<div><span>Who we are</span><span>AA Shopping is a small shop run from Karnataka, India. We pick each item ourselves, check the price, and ship through courier partners across India.</span></div>' +
-        '<div><span>Contact</span><span>WhatsApp <a href="' + esc(waLink('Hi, I have a question about AA Shopping')) + '" target="_blank" rel="noopener">+91 79753 98455</a> \u00b7 email ' + esc(C.shopEmail || '') + '</span></div>' +
-      '</div>' +
-      '<p class="note">We are not a marketplace. Every order is placed by us with our supplier, and your name, phone and address are shared only to ship the parcel.</p>' +
-    '</div>';
-    window.scrollTo(0, 0);
-  }
-
   /* ---------- router ---------- */
   function route() {
     var h = (location.hash || '').replace(/^#\/?/, '');
@@ -529,7 +475,6 @@
     if (parts[0] === 'p' && parts[1]) return viewProduct(parts[1]);
     if (parts[0] === 'order' && parts[1]) return viewOrder(parts[1]);
     if (parts[0] === 'done') return viewDone();
-    if (parts[0] === 'help') return viewHelp();
     return viewHome();
   }
 

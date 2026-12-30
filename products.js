@@ -572,16 +572,6 @@ window.AA_PRODUCTS = [
     desc: "A single line of pearls with a small gold-finish drop, and a pair of matching earrings. Sits close to the neck, so it wears with a plain kurta or a shirt collar."
   },
   {
-    id: "gold-bangle", cat: "accessories", added: "2026-12-22", saleCut: 0,
-    name: "Gold-Plated Stone Bangle",
-    line: "Open band, row of stones",
-    price: 199,
-    cod: true,
-    tag: "Accessories",
-    images: ["assets/img/gold-bangle-1.jpg", "assets/img/gold-bangle-2.jpg", "assets/img/gold-bangle-3.jpg"],
-    desc: "A gold-finish bangle with a gap in the band, so it slips over the wrist instead of being forced on, and a row of small clear stones across the front. Wears on its own or beside a watch."
-  },
-  {
     id: "pearl-earrings-9", cat: "accessories", added: "2026-12-22", saleCut: 1,
     name: "Pearl Earrings, 9 Pairs",
     line: "Hoops, drops and studs",
@@ -640,5 +630,25 @@ window.AA_PRODUCTS = [
     tag: "Home",
     images: ["assets/img/wall-clock-round-1.jpg", "assets/img/wall-clock-round-2.jpg", "assets/img/wall-clock-round-3.jpg"],
     desc: "A round wall clock with a plain white dial, black numerals and a glass front. Runs on one AA cell and hangs on a single nail."
+  },
+  {
+    id: "tealight-holders-2", cat: "home", added: "2026-12-30", saleCut: 3,
+    name: "Crystal Tealight Holder, Pair",
+    line: "Two gold holders with a cut-glass shade",
+    price: 269,
+    cod: true,
+    tag: "Home",
+    images: ["assets/img/tealight-holders-2-1.jpg", "assets/img/tealight-holders-2-2.jpg"],
+    desc: "Two tealight holders, each with a gold metal stem and a cut-glass shade that throws a pattern of light on the wall. They take a standard tealight candle. Sold as a pair."
+  },
+  {
+    id: "terracotta-planter", cat: "home", added: "2026-12-30", saleCut: 3,
+    name: "Terracotta Table Planter",
+    line: "Hand-painted, for a desk or a sill",
+    price: 239,
+    cod: true,
+    tag: "Home",
+    images: ["assets/img/terracotta-planter-1.jpg", "assets/img/terracotta-planter-2.jpg"],
+    desc: "A terracotta pot for a table, a desk or a window sill, with a white pattern painted around it. It has a drainage hole at the base, so a plant can go straight in. Plant not included."
   },
 ];
