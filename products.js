@@ -661,4 +661,14 @@ window.AA_PRODUCTS = [
     images: ["assets/img/bath-shelf-9in1-1.jpg", "assets/img/bath-shelf-9in1-2.jpg", "assets/img/bath-shelf-9in1-3.jpg"],
     desc: "One stainless steel plate that holds the soap, four toothbrushes, a tumbler, a razor and two soap dishes, so the bathroom shelf stops being three separate things. It fixes to the wall with the screws in the pack."
   },
+  {
+    id: "key-stand-flute", cat: "home", added: "2026-12-30", saleCut: 2,
+    name: "Key Stand with Six Hooks",
+    line: "Antique brass finish, six hooks",
+    price: 229,
+    cod: true,
+    tag: "Home",
+    images: ["assets/img/key-stand-flute-1.jpg", "assets/img/key-stand-flute-2.jpg"],
+    desc: "A wall-mounted key stand with six hooks on a brass-finish bar, so keys, a bottle opener and a lanyard all hang in one place by the door. Fixes with the screws in the pack."
+  },
 ];
