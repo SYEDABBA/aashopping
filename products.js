@@ -671,4 +671,14 @@ window.AA_PRODUCTS = [
     images: ["assets/img/key-stand-flute-1.jpg", "assets/img/key-stand-flute-2.jpg"],
     desc: "A wall-mounted key stand with six hooks on a brass-finish bar, so keys, a bottle opener and a lanyard all hang in one place by the door. Fixes with the screws in the pack."
   },
+  {
+    id: "jewellery-box-2layer", cat: "beauty", added: "2026-12-30", saleCut: 3,
+    name: "Jewellery Box, Two Layers",
+    line: "Ring rolls, trays and a mirror",
+    price: 269,
+    cod: true,
+    tag: "Beauty",
+    images: ["assets/img/jewellery-box-2layer-1.jpg", "assets/img/jewellery-box-2layer-2.jpg"],
+    desc: "A two-layer jewellery box with ring rolls in the top tray, small compartments for earrings and a deeper well under the tray for chains and bangles. The lid has a mirror inside and the outside is leather-look."
+  },
 ];
