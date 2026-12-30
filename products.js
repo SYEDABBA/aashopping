@@ -248,7 +248,7 @@ window.AA_PRODUCTS = [
     price: 289,
     cod: true,
     tag: "Phone & Desk",
-    images: ["assets/img/laptopstand6-1.jpg", "assets/img/laptopstand6-2.jpg"],
+    images: ["assets/img/laptopstand6-2.jpg"],
     desc: "A folding aluminium stand that raises a laptop to eye level and leaves space under it for air to move. The legs lock at several heights and fold flat to go into a bag. Silicone pads on the arms stop the laptop sliding."
   },
   {
