@@ -221,7 +221,7 @@ input:focus,textarea:focus{outline:0;border-color:var(--gold);box-shadow:0 0 0 3
 /* seller line + footer nav + policy page headings */
 .ftrnav{font-size:14px;letter-spacing:.02em}
 .ftrnav a{color:inherit;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
-.soldby{margin:14px 0 84px;font-size:13px;line-height:1.7;opacity:.85}
+.soldby{margin:14px 0 18px;font-size:13px;line-height:1.7;opacity:.85}
 .soldby a{color:inherit;text-decoration:underline;text-underline-offset:3px}
 .wrap h2{margin:26px 0 8px;font-size:18px}
 .wrap .sub{opacity:.8}
