@@ -702,4 +702,15 @@ window.AA_PRODUCTS = [
     images: ["assets/img/wardrobe-box-2-1.jpg", "assets/img/wardrobe-box-2-2.jpg"],
     desc: "Two canvas boxes with lids that fold flat when empty, so they sit on a wardrobe top or under a bed and take no room when not in use. Each is about 15 inches long and 9.5 inches high, with a label slot at the front and a lid that lifts off."
   },
+
+  {
+    id: "wall-clock-v", cat: "home", added: "2026-12-30", saleCut: 3,
+    name: "Wall Clock, Black and Copper",
+    line: "10 inch face, copper V stripes",
+    price: 309,
+    cod: true,
+    tag: "Home",
+    images: ["assets/img/wall-clock-v-1.jpg", "assets/img/wall-clock-v-2.jpg", "assets/img/wall-clock-v-3.jpg"],
+    desc: "A 10 inch wall clock with a black face and copper-toned V stripes running behind the hands. The numerals and hands are white, so the time reads from across a room. It hangs from a slot on the back, and the case is plastic with a matte finish."
+  },
 ];
