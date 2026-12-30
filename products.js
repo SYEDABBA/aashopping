@@ -703,4 +703,15 @@ window.AA_PRODUCTS = [
     desc: "Two canvas boxes with lids that fold flat when empty, so they sit on a wardrobe top or under a bed and take no room when not in use. Each is about 15 inches long and 9.5 inches high, with a label slot at the front and a lid that lifts off."
   },
 
-  ];
+  
+  {
+    id: "laundry-basket-lid", cat: "home", added: "2026-12-30", saleCut: 3,
+    name: "Laundry Basket with Lid",
+    line: "Non-woven, 75 litre, folds flat",
+    price: 329,
+    cod: true,
+    tag: "Home",
+    images: ["assets/img/laundry-basket-lid-1.jpg", "assets/img/laundry-basket-lid-2.jpg", "assets/img/laundry-basket-lid-3.jpg", "assets/img/laundry-basket-lid-4.jpg"],
+    desc: "A tall laundry basket with a lid that keeps the washing out of sight. It is stiffened non-woven fabric with a handle on each side, holds about 75 litres, and folds flat when it is empty. The lid lifts off and sits flat on top, and the inside wipes clean."
+  },
+];
