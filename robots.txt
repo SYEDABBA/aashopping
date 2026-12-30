@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://syedabba.github.io/aashopping/sitemap.xml
