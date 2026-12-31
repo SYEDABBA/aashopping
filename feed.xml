@@ -956,5 +956,33 @@
 <g:min_handling_time>1</g:min_handling_time><g:max_handling_time>2</g:max_handling_time>
 <g:min_transit_time>6</g:min_transit_time><g:max_transit_time>10</g:max_transit_time>
 </item>
+<item>
+<g:id>bedsheet-king-3pc</g:id>
+<g:title>King Bedsheet with 2 Pillow Covers</g:title>
+<g:description>A king size flat bedsheet in a printed purple pattern, with two matching pillow covers, so the whole bed is done in one go. The cotton is light, the print runs edge to edge and there is a border along both sides. Three pieces in the pack: one sheet and two pillow covers. Cash on delivery, delivered in 7 to 12 days across India.</g:description>
+<g:link>https://syedabba.github.io/aashopping/bedsheet-king-3pc.html</g:link>
+<g:image_link>https://syedabba.github.io/aashopping/assets/img/bedsheet-king-3pc-1.jpg</g:image_link>
+<g:availability>in_stock</g:availability><g:condition>new</g:condition>
+<g:price>349.00 INR</g:price>
+<g:brand>AA Shopping</g:brand><g:identifier_exists>no</g:identifier_exists>
+<g:google_product_category>Home &amp; Garden &gt; Home Decor</g:google_product_category>
+<g:shipping><g:country>IN</g:country><g:service>Standard</g:service><g:price>0.00 INR</g:price></g:shipping>
+<g:min_handling_time>1</g:min_handling_time><g:max_handling_time>2</g:max_handling_time>
+<g:min_transit_time>6</g:min_transit_time><g:max_transit_time>10</g:max_transit_time>
+</item>
+<item>
+<g:id>wall-mirror-macrame</g:id>
+<g:title>Macrame Wall Mirror, Round</g:title>
+<g:description>A round wall mirror framed in knotted cotton rope, with a fan of fringe around the edge. It hangs from a loop at the top, and at about 10 inches across it suits a small wall, a bedside or a hallway. The glass is plain, so it is a mirror first and a decoration second. Cash on delivery, delivered in 7 to 12 days across India.</g:description>
+<g:link>https://syedabba.github.io/aashopping/wall-mirror-macrame.html</g:link>
+<g:image_link>https://syedabba.github.io/aashopping/assets/img/wall-mirror-macrame-1.jpg</g:image_link>
+<g:availability>in_stock</g:availability><g:condition>new</g:condition>
+<g:price>339.00 INR</g:price>
+<g:brand>AA Shopping</g:brand><g:identifier_exists>no</g:identifier_exists>
+<g:google_product_category>Home &amp; Garden &gt; Home Decor</g:google_product_category>
+<g:shipping><g:country>IN</g:country><g:service>Standard</g:service><g:price>0.00 INR</g:price></g:shipping>
+<g:min_handling_time>1</g:min_handling_time><g:max_handling_time>2</g:max_handling_time>
+<g:min_transit_time>6</g:min_transit_time><g:max_transit_time>10</g:max_transit_time>
+</item>
 </channel>
 </rss>
