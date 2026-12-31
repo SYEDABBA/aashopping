@@ -717,13 +717,13 @@ window.AA_PRODUCTS = [
 
   {
     id: "bedsheet-king-3pc", cat: "home", added: "2026-12-30", saleCut: 3,
-    name: "Fitted King Bedsheet with 2 Pillow Covers",
-    line: "Purple print, elastic corners, 3 pieces",
+    name: "King Bedsheet with 2 Pillow Covers",
+    line: "Purple print, 3 pieces",
     price: 349,
     cod: true,
     tag: "Home",
     images: ["assets/img/bedsheet-king-3pc-1.jpg", "assets/img/bedsheet-king-3pc-2.jpg", "assets/img/bedsheet-king-3pc-3.jpg", "assets/img/bedsheet-king-3pc-4.jpg"],
-    desc: "A king size fitted bedsheet with elastic corners, in a printed purple pattern, and two matching pillow covers, so the whole bed is done in one go. The cotton is light and the print runs edge to edge. Three pieces: one fitted sheet and two pillow covers."
+    desc: "A king size bedsheet in a printed purple pattern, with two matching pillow covers, so the whole bed is done in one go. The cotton is light, the print runs edge to edge and there is a border along both sides. Three pieces in the pack: one bedsheet and two pillow covers."
   },
 
   {
