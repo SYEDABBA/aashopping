@@ -733,7 +733,7 @@ window.AA_PRODUCTS = [
     price: 339,
     cod: true,
     tag: "Home",
-    images: ["assets/img/wall-mirror-macrame-1.jpg", "assets/img/wall-mirror-macrame-2.jpg"],
+    images: ["assets/img/wall-mirror-macrame-1.jpg"],
     desc: "A round wall mirror framed in knotted cotton rope, with a fan of fringe around the edge. It hangs from a loop at the top, and at about 10 inches across it suits a small wall, a bedside or a hallway. The glass is plain, so it is a mirror first and a decoration second."
   },
 
