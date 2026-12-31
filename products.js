@@ -736,4 +736,15 @@ window.AA_PRODUCTS = [
     images: ["assets/img/wall-mirror-macrame-1.jpg", "assets/img/wall-mirror-macrame-2.jpg"],
     desc: "A round wall mirror framed in knotted cotton rope, with a fan of fringe around the edge. It hangs from a loop at the top, and at about 10 inches across it suits a small wall, a bedside or a hallway. The glass is plain, so it is a mirror first and a decoration second."
   },
+
+  {
+    id: "mug-duck", cat: "home", added: "2026-12-31", saleCut: 3,
+    name: "Duck Ceramic Mug",
+    line: "Sleepy duck face, single mug",
+    price: 279,
+    cod: true,
+    tag: "Home",
+    images: ["assets/img/mug-duck-1.jpg", "assets/img/mug-duck-2.jpg", "assets/img/mug-duck-3.jpg", "assets/img/mug-duck-4.jpg"],
+    desc: "A ceramic mug with a sleepy duck face moulded into the side: closed eyes, an orange beak and two little feet. The handle is a plain loop and the glaze is off-white. One mug in the pack, for tea, coffee or hot chocolate."
+  },
 ];
