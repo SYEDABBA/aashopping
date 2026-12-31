@@ -725,4 +725,15 @@ window.AA_PRODUCTS = [
     images: ["assets/img/bedsheet-king-3pc-1.jpg", "assets/img/bedsheet-king-3pc-2.jpg", "assets/img/bedsheet-king-3pc-3.jpg", "assets/img/bedsheet-king-3pc-4.jpg"],
     desc: "A king size flat bedsheet in a printed purple pattern, with two matching pillow covers, so the whole bed is done in one go. The cotton is light, the print runs edge to edge and there is a border along both sides. Three pieces in the pack: one sheet and two pillow covers."
   },
+
+  {
+    id: "wall-mirror-macrame", cat: "home", added: "2026-12-31", saleCut: 3,
+    name: "Macrame Wall Mirror, Round",
+    line: "10 inch, knotted cotton rope",
+    price: 339,
+    cod: true,
+    tag: "Home",
+    images: ["assets/img/wall-mirror-macrame-1.jpg", "assets/img/wall-mirror-macrame-2.jpg"],
+    desc: "A round wall mirror framed in knotted cotton rope, with a fan of fringe around the edge. It hangs from a loop at the top, and at about 10 inches across it suits a small wall, a bedside or a hallway. The glass is plain, so it is a mirror first and a decoration second."
+  },
 ];
