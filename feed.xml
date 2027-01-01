@@ -285,20 +285,6 @@
 <g:min_transit_time>6</g:min_transit_time><g:max_transit_time>10</g:max_transit_time>
 </item>
 <item>
-<g:id>penorg4</g:id>
-<g:title>Metal Mesh Pen and Pencil Holder, 4 Sections</g:title>
-<g:description>A black metal mesh tray with four open sections for pens, pencils, clips and a stapler. The mesh body is rigid, so it does not flex when you pull a pen out. Keeps a study table or office desk in one tidy block. Cash on delivery, delivered in 7 to 12 days across India.</g:description>
-<g:link>https://syedabba.github.io/aashopping/penorg4.html</g:link>
-<g:image_link>https://syedabba.github.io/aashopping/assets/img/penorg4-1.jpg</g:image_link>
-<g:availability>in_stock</g:availability><g:condition>new</g:condition>
-<g:price>299.00 INR</g:price>
-<g:brand>AA Shopping</g:brand><g:identifier_exists>no</g:identifier_exists>
-<g:google_product_category>Electronics &gt; Communications &gt; Telephony</g:google_product_category>
-<g:shipping><g:country>IN</g:country><g:service>Standard</g:service><g:price>0.00 INR</g:price></g:shipping>
-<g:min_handling_time>1</g:min_handling_time><g:max_handling_time>2</g:max_handling_time>
-<g:min_transit_time>6</g:min_transit_time><g:max_transit_time>10</g:max_transit_time>
-</item>
-<item>
 <g:id>laptopstand6</g:id>
 <g:title>Foldable Aluminium Laptop Stand</g:title>
 <g:description>A folding aluminium stand that raises a laptop to eye level and leaves space under it for air to move. The legs lock at several heights and fold flat to go into a bag. Silicone pads on the arms stop the laptop sliding. Cash on delivery, delivered in 7 to 12 days across India.</g:description>
@@ -851,7 +837,7 @@
 <g:link>https://syedabba.github.io/aashopping/tealight-holders-2.html</g:link>
 <g:image_link>https://syedabba.github.io/aashopping/assets/img/tealight-holders-2-1.jpg</g:image_link>
 <g:availability>in_stock</g:availability><g:condition>new</g:condition>
-<g:price>269.00 INR</g:price>
+<g:price>249.00 INR</g:price>
 <g:brand>AA Shopping</g:brand><g:identifier_exists>no</g:identifier_exists>
 <g:google_product_category>Home &amp; Garden &gt; Decor</g:google_product_category>
 <g:shipping><g:country>IN</g:country><g:service>Standard</g:service><g:price>0.00 INR</g:price></g:shipping>
@@ -959,7 +945,7 @@
 <item>
 <g:id>bedsheet-king-3pc</g:id>
 <g:title>King Bedsheet with 2 Pillow Covers</g:title>
-<g:description>A king size flat bedsheet in a printed purple pattern, with two matching pillow covers, so the whole bed is done in one go. The cotton is light, the print runs edge to edge and there is a border along both sides. Three pieces in the pack: one sheet and two pillow covers. Cash on delivery, delivered in 7 to 12 days across India.</g:description>
+<g:description>A king size bedsheet in a printed purple pattern, with two matching pillow covers, so the whole bed is done in one go. The cotton is light, the print runs edge to edge and there is a border along both sides. Three pieces in the pack: one bedsheet and two pillow covers. Cash on delivery, delivered in 7 to 12 days across India.</g:description>
 <g:link>https://syedabba.github.io/aashopping/bedsheet-king-3pc.html</g:link>
 <g:image_link>https://syedabba.github.io/aashopping/assets/img/bedsheet-king-3pc-1.jpg</g:image_link>
 <g:availability>in_stock</g:availability><g:condition>new</g:condition>
@@ -980,6 +966,34 @@
 <g:price>339.00 INR</g:price>
 <g:brand>AA Shopping</g:brand><g:identifier_exists>no</g:identifier_exists>
 <g:google_product_category>Home &amp; Garden &gt; Home Decor</g:google_product_category>
+<g:shipping><g:country>IN</g:country><g:service>Standard</g:service><g:price>0.00 INR</g:price></g:shipping>
+<g:min_handling_time>1</g:min_handling_time><g:max_handling_time>2</g:max_handling_time>
+<g:min_transit_time>6</g:min_transit_time><g:max_transit_time>10</g:max_transit_time>
+</item>
+<item>
+<g:id>mug-duck</g:id>
+<g:title>Duck Ceramic Mug</g:title>
+<g:description>A ceramic mug with a sleepy duck face moulded into the side: closed eyes, an orange beak and two little feet. The handle is a plain loop and the glaze is off-white. One mug in the pack, for tea, coffee or hot chocolate. Cash on delivery, delivered in 7 to 12 days across India.</g:description>
+<g:link>https://syedabba.github.io/aashopping/mug-duck.html</g:link>
+<g:image_link>https://syedabba.github.io/aashopping/assets/img/mug-duck-1.jpg</g:image_link>
+<g:availability>in_stock</g:availability><g:condition>new</g:condition>
+<g:price>279.00 INR</g:price>
+<g:brand>AA Shopping</g:brand><g:identifier_exists>no</g:identifier_exists>
+<g:google_product_category>Home &amp; Garden &gt; Home Decor</g:google_product_category>
+<g:shipping><g:country>IN</g:country><g:service>Standard</g:service><g:price>0.00 INR</g:price></g:shipping>
+<g:min_handling_time>1</g:min_handling_time><g:max_handling_time>2</g:max_handling_time>
+<g:min_transit_time>6</g:min_transit_time><g:max_transit_time>10</g:max_transit_time>
+</item>
+<item>
+<g:id>desk-mat-contour</g:id>
+<g:title>Desk Mat, 23 x 11 inch</g:title>
+<g:description>A wide desk mat that goes under a keyboard and mouse, 23 by 11 inches, so the desk surface is one flat piece instead of a small pad. The print is a black contour map with a fine white line, and the edge is stitched so it does not fray. It rolls up to carry and wipes clean. Cash on delivery, delivered in 7 to 12 days across India.</g:description>
+<g:link>https://syedabba.github.io/aashopping/desk-mat-contour.html</g:link>
+<g:image_link>https://syedabba.github.io/aashopping/assets/img/desk-mat-contour-1.jpg</g:image_link>
+<g:availability>in_stock</g:availability><g:condition>new</g:condition>
+<g:price>239.00 INR</g:price>
+<g:brand>AA Shopping</g:brand><g:identifier_exists>no</g:identifier_exists>
+<g:google_product_category>Electronics &gt; Communications &gt; Telephony &gt; Mobile Phone Accessories</g:google_product_category>
 <g:shipping><g:country>IN</g:country><g:service>Standard</g:service><g:price>0.00 INR</g:price></g:shipping>
 <g:min_handling_time>1</g:min_handling_time><g:max_handling_time>2</g:max_handling_time>
 <g:min_transit_time>6</g:min_transit_time><g:max_transit_time>10</g:max_transit_time>
