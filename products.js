@@ -653,7 +653,7 @@ window.AA_PRODUCTS = [
     desc: "One stainless steel plate that holds the soap, four toothbrushes, a tumbler, a razor and two soap dishes, so the bathroom shelf stops being three separate things. It fixes to the wall with the screws in the pack."
   },
   {
-    id: "key-stand-flute", cat: "home", added: "2026-12-30", saleCut: 2,
+    id: "key-stand-flute", cat: "home", added: "2026-12-30", saleCut: 1,
     name: "Key Stand with Six Hooks",
     line: "Antique brass finish, six hooks",
     price: 229,
@@ -672,7 +672,6 @@ window.AA_PRODUCTS = [
     images: ["assets/img/jewellery-box-2layer-1.jpg", "assets/img/jewellery-box-2layer-2.jpg"],
     desc: "A two-layer jewellery box with ring rolls in the top tray, small compartments for earrings and a deeper well under the tray for chains and bangles. The lid has a mirror inside and the outside is leather-look."
   },
-
   {
     id: "toiletry-bag-hanging", cat: "beauty", added: "2026-12-30", saleCut: 3,
     name: "Hanging Toiletry Bag",
@@ -693,8 +692,6 @@ window.AA_PRODUCTS = [
     images: ["assets/img/wardrobe-box-2-1.jpg", "assets/img/wardrobe-box-2-2.jpg"],
     desc: "Two canvas boxes with lids that fold flat when empty, so they sit on a wardrobe top or under a bed and take no room when not in use. Each is about 15 inches long and 9.5 inches high, with a label slot at the front and a lid that lifts off."
   },
-
-  
   {
     id: "laundry-basket-lid", cat: "home", added: "2026-12-30", saleCut: 3,
     name: "Laundry Basket with Lid",
@@ -705,9 +702,8 @@ window.AA_PRODUCTS = [
     images: ["assets/img/laundry-basket-lid-1.jpg", "assets/img/laundry-basket-lid-2.jpg", "assets/img/laundry-basket-lid-3.jpg", "assets/img/laundry-basket-lid-4.jpg"],
     desc: "A tall laundry basket with a lid that keeps the washing out of sight. It is stiffened non-woven fabric with a handle on each side, holds about 75 litres, and folds flat when it is empty. The lid lifts off and sits flat on top, and the inside wipes clean."
   },
-
   {
-    id: "bedsheet-king-3pc", cat: "home", added: "2026-12-30", saleCut: 3,
+    id: "bedsheet-king-3pc", cat: "home", added: "2026-12-30", saleCut: 5,
     name: "King Bedsheet with 2 Pillow Covers",
     line: "Purple print, 3 pieces",
     price: 349,
@@ -716,7 +712,6 @@ window.AA_PRODUCTS = [
     images: ["assets/img/bedsheet-king-3pc-1.jpg", "assets/img/bedsheet-king-3pc-2.jpg", "assets/img/bedsheet-king-3pc-3.jpg", "assets/img/bedsheet-king-3pc-4.jpg"],
     desc: "A king size bedsheet in a printed purple pattern, with two matching pillow covers, so the whole bed is done in one go. The cotton is light, the print runs edge to edge and there is a border along both sides. Three pieces in the pack: one bedsheet and two pillow covers."
   },
-
   {
     id: "wall-mirror-macrame", cat: "home", added: "2026-12-31", saleCut: 3,
     name: "Macrame Wall Mirror, Round",
@@ -727,9 +722,8 @@ window.AA_PRODUCTS = [
     images: ["assets/img/wall-mirror-macrame-1.jpg"],
     desc: "A round wall mirror framed in knotted cotton rope, with a fan of fringe around the edge. It hangs from a loop at the top, and at about 10 inches across it suits a small wall, a bedside or a hallway. The glass is plain, so it is a mirror first and a decoration second."
   },
-
   {
-    id: "mug-duck", cat: "home", added: "2026-12-31", saleCut: 3,
+    id: "mug-duck", cat: "home", added: "2026-12-31", saleCut: 5,
     name: "Duck Ceramic Mug",
     line: "Sleepy duck face, single mug",
     price: 279,
@@ -737,5 +731,15 @@ window.AA_PRODUCTS = [
     tag: "Home",
     images: ["assets/img/mug-duck-1.jpg", "assets/img/mug-duck-2.jpg", "assets/img/mug-duck-3.jpg", "assets/img/mug-duck-4.jpg"],
     desc: "A ceramic mug with a sleepy duck face moulded into the side: closed eyes, an orange beak and two little feet. The handle is a plain loop and the glaze is off-white. One mug in the pack, for tea, coffee or hot chocolate."
+  },
+  {
+    id: "desk-mat-contour", cat: "phone", added: "2027-01-01", saleCut: 2,
+    name: "Desk Mat, 23 x 11 inch",
+    line: "Contour print, stitched edge",
+    price: 239,
+    cod: true,
+    tag: "Phone & Desk",
+    images: ["assets/img/desk-mat-contour-1.jpg"],
+    desc: "A wide desk mat that goes under a keyboard and mouse, 23 by 11 inches, so the desk surface is one flat piece instead of a small pad. The print is a black contour map with a fine white line, and the edge is stitched so it does not fray. It rolls up to carry and wipes clean."
   },
 ];
