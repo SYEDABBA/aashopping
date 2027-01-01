@@ -231,16 +231,7 @@ window.AA_PRODUCTS = [
     images: ["assets/img/deskorg5-1.jpg", "assets/img/deskorg5-2.jpg", "assets/img/deskorg5-3.jpg"],
     desc: "A plastic desk tidy with open sections on top for pens, clips and notes, and two clear pull-out drawers below for the small things that get lost. Sits on a study table, office desk or dressing table. The clear drawers show what is inside without opening them."
   },
-  {
-    id: "penorg4", cat: "phone", added: "2026-12-16", saleCut: 2,
-    name: "Metal Mesh Pen and Pencil Holder, 4 Sections",
-    line: "Four open compartments in black mesh",
-    price: 299,
-    cod: true,
-    tag: "Phone & Desk",
-    images: ["assets/img/penorg4-1.jpg", "assets/img/penorg4-2.jpg"],
-    desc: "A black metal mesh tray with four open sections for pens, pencils, clips and a stapler. The mesh body is rigid, so it does not flex when you pull a pen out. Keeps a study table or office desk in one tidy block."
-  },
+  
   {
     id: "laptopstand6", cat: "phone", added: "2026-12-16", saleCut: 2,
     name: "Foldable Aluminium Laptop Stand",
@@ -635,7 +626,7 @@ window.AA_PRODUCTS = [
     id: "tealight-holders-2", cat: "home", added: "2026-12-30", saleCut: 3,
     name: "Crystal Tealight Holder, Pair",
     line: "Two gold holders with a cut-glass shade",
-    price: 269,
+    price: 249,
     cod: true,
     tag: "Home",
     images: ["assets/img/tealight-holders-2-1.jpg", "assets/img/tealight-holders-2-2.jpg"],
