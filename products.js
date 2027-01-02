@@ -749,7 +749,7 @@ window.AA_PRODUCTS = [
     price: 299,
     cod: true,
     tag: "Desk",
-    images: ["assets/img/desk-pen-stand-globe-1.jpg", "assets/img/desk-pen-stand-globe-2.jpg", "assets/img/desk-pen-stand-globe-3.jpg", "assets/img/desk-pen-stand-globe-4.jpg"],
+    images: ["assets/img/desk-pen-stand-globe-2.jpg", "assets/img/desk-pen-stand-globe-3.jpg", "assets/img/desk-pen-stand-globe-1.jpg", "assets/img/desk-pen-stand-globe-4.jpg"],
     desc: "A black acrylic caddy that keeps a desk tidy: two pen cups at the back, a small globe and a dated calendar block on the front, a slot for a phone or cards, and a little tray for clips and pins. Comes with a pen and a small flag. Wipes clean."
   },
 ];
