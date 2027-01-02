@@ -742,4 +742,14 @@ window.AA_PRODUCTS = [
     images: ["assets/img/desk-mat-contour-1.jpg"],
     desc: "A wide desk mat that goes under a keyboard and mouse, 23 by 11 inches, so the desk surface is one flat piece instead of a small pad. The print is a black contour map with a fine white line, and the edge is stitched so it does not fray. It rolls up to carry and wipes clean."
   },
+  {
+    id: "desk-pen-stand-globe", cat: "desk", added: "2027-01-02", saleCut: 3,
+    name: "Desk Pen Stand with Globe and Calendar",
+    line: "Acrylic, with pen and flag",
+    price: 299,
+    cod: true,
+    tag: "Desk",
+    images: ["assets/img/desk-pen-stand-globe-1.jpg", "assets/img/desk-pen-stand-globe-2.jpg", "assets/img/desk-pen-stand-globe-3.jpg", "assets/img/desk-pen-stand-globe-4.jpg"],
+    desc: "A black acrylic caddy that keeps a desk tidy: two pen cups at the back, a small globe and a dated calendar block on the front, a slot for a phone or cards, and a little tray for clips and pins. Comes with a pen and a small flag. Wipes clean."
+  },
 ];
