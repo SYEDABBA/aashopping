@@ -102,7 +102,7 @@ window.AA_PRODUCTS = [
     tag: "Clothes",
     images: ["assets/img/grass-print-kurti-1.jpg", "assets/img/grass-print-kurti-2.jpg", "assets/img/grass-print-kurti-3.jpg", "assets/img/grass-print-kurti-4.jpg"],
     sizes: ["S", "M", "L", "XL", "XXL", "XXXL"],
-    desc: "Khadi cotton kurti with bottom wear in a grass print. Available sizes: S, M, L, XL, XXL, XXXL - sets also come as top and bottom combinations (S/M, M/L, L/XL, XL/XXL, XXL/XXXL) - order karte waqt size batana."
+    desc: "Khadi cotton kurti with bottom wear in a grass print."
   },
   {
     id: "pink-striped-kurti-set", cat: "clothes", added: "2026-12-16", saleCut: 1,
@@ -113,7 +113,7 @@ window.AA_PRODUCTS = [
     tag: "Clothes",
     images: ["assets/img/pink-striped-kurti-set-2.jpg", "assets/img/pink-striped-kurti-set-3.jpg"],
     sizes: ["XS", "S", "M", "L", "XL", "XXL", "XXXL"],
-    desc: "Pink kurti with a light floral print, matching pyjama and a plain dupatta. Daily wear. Available sizes: XS, S, M, L, XL, XXL, XXXL - order karte waqt size batana."
+    desc: "Pink kurti with a light floral print, matching pyjama and a plain dupatta. Daily wear."
   },
   {
     id: "blue-embroidered-kurti-set", cat: "clothes", added: "2026-12-16", saleCut: 1,
@@ -124,7 +124,7 @@ window.AA_PRODUCTS = [
     tag: "Clothes",
     images: ["assets/img/blue-embroidered-kurti-set-1.jpg", "assets/img/blue-embroidered-kurti-set-2.jpg", "assets/img/blue-embroidered-kurti-set-3.jpg"],
     sizes: ["S", "M", "L", "XL", "XXL", "XXXL"],
-    desc: "Embroidered kurti with palazzo and dupatta in blue. Available sizes: S, M, L, XL, XXL, XXXL - order karte waqt size batana."
+    desc: "Embroidered kurti with palazzo and dupatta in blue."
   },
   {
     id: "rani-pink-kurti-pant", cat: "clothes", added: "2026-12-16", saleCut: 5,
@@ -135,7 +135,7 @@ window.AA_PRODUCTS = [
     tag: "Clothes",
     images: ["assets/img/rani-pink-kurti-pant-1.jpg", "assets/img/rani-pink-kurti-pant-2.jpg", "assets/img/rani-pink-kurti-pant-3.jpg", "assets/img/rani-pink-kurti-pant-4.jpg"],
     sizes: ["XXS", "S", "M", "L", "XL", "XXL", "XXXL"],
-    desc: "Rayon slub kurti and pant set in rani pink with neck embroidery and a lace border. Office or daily wear. Available sizes: XXS, S, M, L, XL, XXL, XXXL - order karte waqt size batana."
+    desc: "Rayon slub kurti and pant set in rani pink with neck embroidery and a lace border. Office or daily wear."
   },
   {
     id: "black-sling-bag", cat: "accessories", added: "2026-12-16", saleCut: 1,
@@ -185,8 +185,8 @@ window.AA_PRODUCTS = [
     cod: true,
     tag: "Kids",
     images: ["assets/img/printed-frock-1.jpg", "assets/img/printed-frock-2.jpg", "assets/img/printed-frock-3.jpg"],
-    sizes: ["12-18 Months", "18-24 Months", "1-2 Years", "3-4 Years", "4-5 Years", "5-6 Years", "6-7 Years", "7-8 Years", "8-9 Years"],
-    desc: "Sleeveless printed frock for girls, festive wear. Available sizes: 0-2M, 0-3M, 3-6M, 6-12M, 12-18M, 18-24M, 0-1Y, 1-2Y, 2-3Y, 3-4Y, 4-5Y, 5-6Y, 6-7Y, 7-8Y, 8-9Y - order karte waqt size batana."
+    sizes: ["0-2 Months", "0-3 Months", "0-6 Months", "2-4 Months", "3-6 Months", "4-6 Months", "6-9 Months", "9-12 Months", "6-12 Months", "12-18 Months", "18-24 Months", "0-1 Years", "1-2 Years", "2-3 Years", "3-4 Years", "4-5 Years", "5-6 Years", "6-7 Years", "7-8 Years", "8-9 Years"],
+    desc: "Sleeveless printed frock for girls, festive wear."
   },
   {
     id: "ruffle-jacket-dress", cat: "kids", added: "2026-12-16", saleCut: 0,
@@ -196,8 +196,8 @@ window.AA_PRODUCTS = [
     cod: true,
     tag: "Kids",
     images: ["assets/img/ruffle-jacket-dress-1.jpg", "assets/img/ruffle-jacket-dress-2.jpg", "assets/img/ruffle-jacket-dress-3.jpg", "assets/img/ruffle-jacket-dress-4.jpg"],
-    sizes: ["0-3 Months", "0-6 Months", "3-6 Months", "6-9 Months", "9-12 Months", "6-12 Months", "12-18 Months", "18-24 Months", "1-2 Years", "3-4 Years", "4-5 Years"],
-    desc: "Baby girl dress with a ruffle trim jacket and an applique mesh flare hem. Available sizes: 0-3M, 3-6M, 6-9M, 9-12M, 12-18M, 18-24M, 1-2Y, 2-3Y, 3-4Y, 4-5Y - order karte waqt size batana."
+    sizes: ["0-3 Months", "0-6 Months", "3-6 Months", "6-9 Months", "9-12 Months", "6-12 Months", "12-18 Months", "18-24 Months", "1-2 Years", "2-3 Years", "3-4 Years", "4-5 Years"],
+    desc: "Baby girl dress with a ruffle trim jacket and an applique mesh flare hem."
   },
   {
     id: "tulle-party-dress", cat: "kids", added: "2026-12-16", saleCut: 1,
@@ -207,8 +207,8 @@ window.AA_PRODUCTS = [
     cod: true,
     tag: "Kids",
     images: ["assets/img/tulle-party-dress-2.jpg", "assets/img/tulle-party-dress-3.jpg"],
-    sizes: ["12-18 Months", "18-24 Months", "1-2 Years", "2-3 Years", "3-4 Years", "4-5 Years"],
-    desc: "Pink party dress with a layered tulle skirt, embellished bodice, sequins and ruffles. Available sizes: 0-2M, 0-3M, 6-9M, 9-12M, 12-18M, 18-24M, 0-1Y, 1-2Y, 2-3Y, 3-4Y, 4-5Y - order karte waqt size batana."
+    sizes: ["0-2 Months", "0-3 Months", "6-9 Months", "9-12 Months", "6-12 Months", "12-18 Months", "18-24 Months", "0-1 Years", "1-2 Years", "2-3 Years", "3-4 Years", "4-5 Years"],
+    desc: "Pink party dress with a layered tulle skirt, embellished bodice, sequins and ruffles."
   },
   {
     id: "pinafore-dress", cat: "kids", added: "2026-12-16", saleCut: 1,
@@ -218,8 +218,8 @@ window.AA_PRODUCTS = [
     cod: true,
     tag: "Kids",
     images: ["assets/img/pinafore-dress-1.jpg", "assets/img/pinafore-dress-2.jpg", "assets/img/pinafore-dress-3.jpg", "assets/img/pinafore-dress-4.jpg"],
-    sizes: ["3-6 Months", "4-6 Months", "6-9 Months", "9-12 Months", "6-12 Months", "12-18 Months", "18-24 Months", "0-1 Years", "1-2 Years", "2-3 Years", "3-4 Years", "4-5 Years"],
-    desc: "Pinafore style dress with a layered skirt, above the knee, printed I love Dad and Mom. Available sizes: 0-2M, 0-3M, 3-6M, 6-9M, 9-12M, 12-18M, 18-24M, 0-1Y, 1-2Y, 2-3Y, 3-4Y, 4-5Y - order karte waqt size batana."
+    sizes: ["0-2 Months", "0-3 Months", "2-4 Months", "3-6 Months", "4-6 Months", "6-9 Months", "9-12 Months", "6-12 Months", "12-18 Months", "18-24 Months", "0-1 Years", "1-2 Years", "2-3 Years", "3-4 Years", "4-5 Years"],
+    desc: "Pinafore style dress with a layered skirt, above the knee, printed I love Dad and Mom."
   },
   {
     id: "deskorg5", cat: "phone", added: "2026-12-16", saleCut: 2,
