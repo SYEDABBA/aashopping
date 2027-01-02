@@ -181,7 +181,7 @@ window.AA_PRODUCTS = [
     id: "printed-frock", cat: "kids", added: "2026-12-16", saleCut: 1,
     name: "Printed Sleeveless Frock",
     line: "Sleeveless, printed",
-    price: 279,
+    price: 219,
     cod: true,
     tag: "Kids",
     images: ["assets/img/printed-frock-1.jpg", "assets/img/printed-frock-2.jpg", "assets/img/printed-frock-3.jpg"],
