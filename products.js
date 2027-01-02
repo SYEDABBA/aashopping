@@ -95,47 +95,47 @@ window.AA_PRODUCTS = [
   },
   {
     id: "grass-print-kurti", cat: "clothes", added: "2026-12-16", saleCut: 3,
-    name: "Grass Print Kurti Set",
+    name: "Grass Print Kurti Set (S to XXXL)",
     line: "Kurti with palazzo, grass print",
-    price: 339,
+    price: 379,
     cod: true,
     tag: "Clothes",
     images: ["assets/img/grass-print-kurti-1.jpg", "assets/img/grass-print-kurti-2.jpg", "assets/img/grass-print-kurti-3.jpg", "assets/img/grass-print-kurti-4.jpg"],
     sizes: ["S", "M", "L", "XL", "XXL", "XXXL"],
-    desc: "Khadi cotton kurti with bottom wear in a grass print."
+    desc: "Khadi cotton kurti with bottom wear in a grass print. Available sizes: S, M, L, XL, XXL, XXXL - sets also come as top and bottom combinations (S/M, M/L, L/XL, XL/XXL, XXL/XXXL) - order karte waqt size batana."
   },
   {
     id: "pink-striped-kurti-set", cat: "clothes", added: "2026-12-16", saleCut: 1,
-    name: "Pink Floral Print Kurti, Pyjama & Dupatta Set",
+    name: "Pink Floral Print Kurti, Pyjama & Dupatta Set (XS to XXXL)",
     line: "Kurti, pyjama and dupatta",
     price: 389,
     cod: true,
     tag: "Clothes",
     images: ["assets/img/pink-striped-kurti-set-2.jpg", "assets/img/pink-striped-kurti-set-3.jpg"],
     sizes: ["XS", "S", "M", "L", "XL", "XXL", "XXXL"],
-    desc: "Pink kurti with a light floral print, matching pyjama and a plain dupatta. Daily wear."
+    desc: "Pink kurti with a light floral print, matching pyjama and a plain dupatta. Daily wear. Available sizes: XS, S, M, L, XL, XXL, XXXL - order karte waqt size batana."
   },
   {
     id: "blue-embroidered-kurti-set", cat: "clothes", added: "2026-12-16", saleCut: 1,
-    name: "Blue Embroidered Kurti, Palazzo & Dupatta Set",
+    name: "Blue Embroidered Kurti, Palazzo & Dupatta Set (S to XXXL)",
     line: "Kurti, palazzo and dupatta",
     price: 409,
     cod: true,
     tag: "Clothes",
     images: ["assets/img/blue-embroidered-kurti-set-1.jpg", "assets/img/blue-embroidered-kurti-set-2.jpg", "assets/img/blue-embroidered-kurti-set-3.jpg"],
     sizes: ["S", "M", "L", "XL", "XXL", "XXXL"],
-    desc: "Embroidered kurti with palazzo and dupatta in blue."
+    desc: "Embroidered kurti with palazzo and dupatta in blue. Available sizes: S, M, L, XL, XXL, XXXL - order karte waqt size batana."
   },
   {
     id: "rani-pink-kurti-pant", cat: "clothes", added: "2026-12-16", saleCut: 5,
-    name: "Rani Pink Embroidered Kurti & Pant Set",
+    name: "Rani Pink Embroidered Kurti & Pant Set (XXS to XXXL)",
     line: "Embroidered kurti with pant",
-    price: 509,
+    price: 619,
     cod: true,
     tag: "Clothes",
     images: ["assets/img/rani-pink-kurti-pant-1.jpg", "assets/img/rani-pink-kurti-pant-2.jpg", "assets/img/rani-pink-kurti-pant-3.jpg", "assets/img/rani-pink-kurti-pant-4.jpg"],
     sizes: ["XXS", "S", "M", "L", "XL", "XXL", "XXXL"],
-    desc: "Rayon slub kurti and pant set in rani pink with neck embroidery and a lace border. Office or daily wear."
+    desc: "Rayon slub kurti and pant set in rani pink with neck embroidery and a lace border. Office or daily wear. Available sizes: XXS, S, M, L, XL, XXL, XXXL - order karte waqt size batana."
   },
   {
     id: "black-sling-bag", cat: "accessories", added: "2026-12-16", saleCut: 1,
@@ -190,36 +190,36 @@ window.AA_PRODUCTS = [
   },
   {
     id: "ruffle-jacket-dress", cat: "kids", added: "2026-12-16", saleCut: 0,
-    name: "Ruffle Jacket & Mesh Flare Dress",
+    name: "Ruffle Jacket & Mesh Flare Dress (0-3 Months to 4-5 Years)",
     line: "Dress with a ruffle jacket",
-    price: 289,
+    price: 349,
     cod: true,
     tag: "Kids",
     images: ["assets/img/ruffle-jacket-dress-1.jpg", "assets/img/ruffle-jacket-dress-2.jpg", "assets/img/ruffle-jacket-dress-3.jpg", "assets/img/ruffle-jacket-dress-4.jpg"],
     sizes: ["0-3 Months", "0-6 Months", "3-6 Months", "6-9 Months", "9-12 Months", "6-12 Months", "12-18 Months", "18-24 Months", "1-2 Years", "3-4 Years", "4-5 Years"],
-    desc: "Baby girl dress with a ruffle trim jacket and an applique mesh flare hem."
+    desc: "Baby girl dress with a ruffle trim jacket and an applique mesh flare hem. Available sizes: 0-3M, 3-6M, 6-9M, 9-12M, 12-18M, 18-24M, 1-2Y, 2-3Y, 3-4Y, 4-5Y - order karte waqt size batana."
   },
   {
     id: "tulle-party-dress", cat: "kids", added: "2026-12-16", saleCut: 1,
-    name: "Pink Layered Tulle Party Dress",
+    name: "Pink Layered Tulle Party Dress (0-2 Months to 4-5 Years)",
     line: "Layered tulle skirt, sequins",
     price: 439,
     cod: true,
     tag: "Kids",
     images: ["assets/img/tulle-party-dress-2.jpg", "assets/img/tulle-party-dress-3.jpg"],
     sizes: ["12-18 Months", "18-24 Months", "1-2 Years", "2-3 Years", "3-4 Years", "4-5 Years"],
-    desc: "Pink party dress with a layered tulle skirt, embellished bodice, sequins and ruffles."
+    desc: "Pink party dress with a layered tulle skirt, embellished bodice, sequins and ruffles. Available sizes: 0-2M, 0-3M, 6-9M, 9-12M, 12-18M, 18-24M, 0-1Y, 1-2Y, 2-3Y, 3-4Y, 4-5Y - order karte waqt size batana."
   },
   {
     id: "pinafore-dress", cat: "kids", added: "2026-12-16", saleCut: 1,
-    name: "Pink Pinafore Dress",
+    name: "Pink Pinafore Dress (0-2 Months to 4-5 Years)",
     line: "Heart print, above the knee",
-    price: 229,
+    price: 239,
     cod: true,
     tag: "Kids",
     images: ["assets/img/pinafore-dress-1.jpg", "assets/img/pinafore-dress-2.jpg", "assets/img/pinafore-dress-3.jpg", "assets/img/pinafore-dress-4.jpg"],
     sizes: ["3-6 Months", "4-6 Months", "6-9 Months", "9-12 Months", "6-12 Months", "12-18 Months", "18-24 Months", "0-1 Years", "1-2 Years", "2-3 Years", "3-4 Years", "4-5 Years"],
-    desc: "Pinafore style dress with a layered skirt, above the knee, printed I love Dad and Mom."
+    desc: "Pinafore style dress with a layered skirt, above the knee, printed I love Dad and Mom. Available sizes: 0-2M, 0-3M, 3-6M, 6-9M, 9-12M, 12-18M, 18-24M, 0-1Y, 1-2Y, 2-3Y, 3-4Y, 4-5Y - order karte waqt size batana."
   },
   {
     id: "deskorg5", cat: "phone", added: "2026-12-16", saleCut: 2,
