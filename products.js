@@ -179,14 +179,14 @@ window.AA_PRODUCTS = [
   },
   {
     id: "printed-frock", cat: "kids", added: "2026-12-16", saleCut: 1,
-    name: "Printed Sleeveless Frock",
+    name: "Printed Sleeveless Frock (0-2 Months to 8-9 Years)",
     line: "Sleeveless, printed",
     price: 279,
     cod: true,
     tag: "Kids",
     images: ["assets/img/printed-frock-1.jpg", "assets/img/printed-frock-2.jpg", "assets/img/printed-frock-3.jpg"],
     sizes: ["12-18 Months", "18-24 Months", "1-2 Years", "3-4 Years", "4-5 Years", "5-6 Years", "6-7 Years", "7-8 Years", "8-9 Years"],
-    desc: "Sleeveless printed frock for girls, festive wear."
+    desc: "Sleeveless printed frock for girls, festive wear. Available sizes: 0-2M, 0-3M, 3-6M, 6-12M, 12-18M, 18-24M, 0-1Y, 1-2Y, 2-3Y, 3-4Y, 4-5Y, 5-6Y, 6-7Y, 7-8Y, 8-9Y - order karte waqt size batana."
   },
   {
     id: "ruffle-jacket-dress", cat: "kids", added: "2026-12-16", saleCut: 0,
