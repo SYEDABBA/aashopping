@@ -221,7 +221,7 @@
 <g:link>https://syedabba.github.io/aashopping/printed-frock.html</g:link>
 <g:image_link>https://syedabba.github.io/aashopping/assets/img/printed-frock-1.jpg</g:image_link>
 <g:availability>in_stock</g:availability><g:condition>new</g:condition>
-<g:price>279.00 INR</g:price>
+<g:price>219.00 INR</g:price>
 <g:brand>AA Shopping</g:brand><g:identifier_exists>no</g:identifier_exists>
 <g:google_product_category>Apparel &amp; Accessories &gt; Clothing &gt; Baby &amp; Toddler Clothing</g:google_product_category>
 <g:shipping><g:country>IN</g:country><g:service>Standard</g:service><g:price>0.00 INR</g:price></g:shipping>
@@ -994,6 +994,20 @@
 <g:price>239.00 INR</g:price>
 <g:brand>AA Shopping</g:brand><g:identifier_exists>no</g:identifier_exists>
 <g:google_product_category>Electronics &gt; Communications &gt; Telephony &gt; Mobile Phone Accessories</g:google_product_category>
+<g:shipping><g:country>IN</g:country><g:service>Standard</g:service><g:price>0.00 INR</g:price></g:shipping>
+<g:min_handling_time>1</g:min_handling_time><g:max_handling_time>2</g:max_handling_time>
+<g:min_transit_time>6</g:min_transit_time><g:max_transit_time>10</g:max_transit_time>
+</item>
+<item>
+<g:id>desk-pen-stand-globe</g:id>
+<g:title>Desk Pen Stand with Globe and Calendar</g:title>
+<g:description>A black acrylic caddy that keeps a desk tidy: two pen cups at the back, a small globe and a dated calendar block on the front, a slot for a phone or cards, and a little tray for clips and pins. Comes with a pen and a small flag. Wipes clean. Cash on delivery, delivered in 7 to 12 days across India.</g:description>
+<g:link>https://syedabba.github.io/aashopping/desk-pen-stand-globe.html</g:link>
+<g:image_link>https://syedabba.github.io/aashopping/assets/img/desk-pen-stand-globe-1.jpg</g:image_link>
+<g:availability>in_stock</g:availability><g:condition>new</g:condition>
+<g:price>299.00 INR</g:price>
+<g:brand>AA Shopping</g:brand><g:identifier_exists>no</g:identifier_exists>
+<g:google_product_category>Home &amp; Garden</g:google_product_category>
 <g:shipping><g:country>IN</g:country><g:service>Standard</g:service><g:price>0.00 INR</g:price></g:shipping>
 <g:min_handling_time>1</g:min_handling_time><g:max_handling_time>2</g:max_handling_time>
 <g:min_transit_time>6</g:min_transit_time><g:max_transit_time>10</g:max_transit_time>
